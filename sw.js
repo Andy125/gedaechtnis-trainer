@@ -1,6 +1,6 @@
 // Offline-Speicher für den Gedächtnis-Trainer.
 // Nach jeder Änderung an der App die Versionsnummer erhöhen, damit Handys die neue Fassung laden.
-const CACHE = "gedaechtnis-v2";
+const CACHE = "gedaechtnis-v3";
 const FILES = ["./", "index.html", "manifest.webmanifest", "icon-192.png", "icon-512.png", "apple-touch-icon.png"];
 
 self.addEventListener("install", e => {
